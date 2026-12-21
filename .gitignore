@@ -1,0 +1,7 @@
+# 日志
+*.log
+cleanup-log.txt
+
+# Windows
+Thumbs.db
+desktop.ini
